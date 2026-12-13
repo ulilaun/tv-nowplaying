@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Jetzt läuft</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #05070c; color: #fff;
+    font-family: "SamsungOne", "Segoe UI", Roboto, Arial, sans-serif; }
+  body { display: flex; align-items: center; justify-content: center; flex-direction: column; }
+  h1 { font-weight: 300; font-size: 48px; margin: 0 0 16px; }
+  p { color: rgba(255,255,255,.6); font-size: 24px; margin: 0; }
+</style>
+</head>
+<body>
+<h1>Jetzt läuft</h1>
+<p id="msg">Verbinde mit Home Assistant …</p>
+<script>
+  // Die eigentliche Seite liegt in Home Assistant (/config/www/tv-nowplaying/index.html).
+  // Adresse bei Bedarf hier anpassen.
+  var TARGET = 'http://192.168.178.69:8123/local/tv-nowplaying/index.html';
+  setTimeout(function () {
+    document.getElementById('msg').textContent = 'Home Assistant ist nicht erreichbar: ' + TARGET;
+  }, 15000);
+  location.replace(TARGET);
+</script>
+</body>
+</html>

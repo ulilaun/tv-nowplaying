@@ -1,0 +1,9 @@
+{
+  "name": "tv-nowplaying",
+  "version": "1.0.0",
+  "description": "Jetzt läuft – Vollbild-Anzeige für Music Assistant über Home Assistant",
+  "packageType": "app",
+  "appName": "Jetzt läuft",
+  "appPath": "app/index.html",
+  "keys": []
+}

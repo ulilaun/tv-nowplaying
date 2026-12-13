@@ -2,7 +2,7 @@
 
 Vollbild-Anzeige „Jetzt läuft“ für den Samsung-Fernseher. Das Modul leitet nur auf die Seite weiter, die in Home Assistant liegt:
 
-`http://192.168.178.69:8123/local/tv-nowplaying/index.html`
+`http://192.168.178.xxx:8123/local/tv-nowplaying/index.html`
 
 Wenn sich die Adresse von Home Assistant ändert, die Variable `TARGET` in `app/index.html` anpassen.
 

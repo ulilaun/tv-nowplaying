@@ -21,7 +21,7 @@
   setTimeout(function () {
     document.getElementById('msg').textContent = 'Home Assistant ist nicht erreichbar: ' + TARGET;
   }, 15000);
-  location.replace(TARGET);
+  location.replace(TARGET + '?t=' + Date.now());
 </script>
 </body>
 </html>
